@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blood Hive</title>
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="icon" href="images/hivelogo.png" type="image/x-icon">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="menu" id="menuu" onclick="toggleMenu()">
+            <img src="images/account.png" alt="Menu" class="menu-icon">
+        </div>
+         <!-- Sliding Menu -->
+         <nav id="slide-menu">
+            <button class="close-btn" onclick="toggleMenu()">×</button>
+            <ul>
+                <li><h3>USER PROFILE</h3></li>
+                <li><img src="images/xavier.jpeg" alt="Profile Photo" class="profile-photo"></li>
+                <li><a href="html/profile.html">Edit Profile</a></li>
+                <hr>
+                <li><h3>DONOR</h3></li>
+                <li><a href="html/donation_form.html">Donate Blood</a></li>
+                <li><a href="html/donation_history.html">Donation History</a></li>
+                <hr>
+                <li><h3>RECIPIENT</h3></li>
+                <li><a href="html/request_form.html">Blood Request</a></li>
+                <li><a href="html/request_history.html">Request History</a></li>
+                <hr>
+                <li><h3>HELP & SUPPORT</h3></li>
+                <li><a href="html/about.html">About Us</a></li>
+                <li><a href="html/contactUs.html">Contact Us</a></li>
+                <hr>
+                <li><h3>MORE INFO</h3></li>
+                <li><a href="html/bloo.html">Facts about Blood Donation</a></li>
+                <li><a href="https://www.youtube.com/watch?v=M5ADyLmmoIc" target="_blank">Who can be a Donor</a></li>
+                <hr>
+                <li><a href="html/login.html">Sign out</a></li>
+            </ul>
+        </nav>
+        <div class="logo">
+            <img src="images/hivelogo.png" alt="Blood Hive">
+            <span>BLOOD HIVE</span>
+        </div>
+        <div class="slogan">"your blood donation is a gift straight from heart."</div>
+        <div class="login">
+            <button><a href="html/login.html">Logout</a></button>
+        </div>
+    </header>
+
+    <!-- Video -->
+    <section class="video-section">
+        
+        
+        <video class="intro-video" autoplay muted loop>
+            <source src="videos/videoplayback (online-video-cutter.com).mp4" type="video/mp4">
+        </video>
+    </section>
+
+    <!-- Action Buttons -->
+    <div class="action-buttons">
+        <button><a href="html/donation_form.html">Donate Now</a></button>
+        <button><a href="html/request_form.html">Request Now</a></button>
+    </div>
+
+    <!-- Content heading -->
+    <div class="contents-heading">
+        <h2>Contents</h2>
+        <hr>
+    </div>
+
+    <!-- Slider -->
+    <div class="slider-container">
+       
+        <div class="slider">
+            <button class="prev-button" onclick="scrollSlider(-1)"><</button>
+            <a href="html/howtodonate.html" class="slider-tab" style="background-image: url('images/howtodonate.jpg');">
+                <span>Understanding Blood Donation</span>
+            </a>
+            <a href="html/availability.html" class="slider-tab" style="background-image: url('images/bloodavail.jpg');">
+                <span>Blood Availability</span>
+            </a>
+            <a href="html/upcoming.html" class="slider-tab" style="background-image: url('images/upcomingdrive.jpg');">
+                <span>Upcoming Donation Drives</span>
+            </a>
+            <a href="html/faqs.html" class="slider-tab" style="background-image: url('images/faqsimg.jpg');">
+                <span>FAQs</span>
+            </a>
+            <a href="https://www.google.com/maps/search/blood+banks+near+me" class="slider-tab" style="background-image: url('images/bloodbankimg.jpg');" target="_blank">
+                <span>Find Nearest Blood Bank</span>
+            </a>
+        </div>
+        
+        <button class="next-button" onclick="scrollSlider(1)">></button>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-icons">
+            <a href="https://facebook.com" target="_blank" class="icon"><img src="images/facebook.png" alt="Facebook"></a>
+            <a href="https://twitter.com" target="_blank" class="icon"><img src="images/twitter.png" alt="Twitter"></a>
+            <a href="https://instagram.com" target="_blank" class="icon"><img src="images/instagram.png" alt="Instagram"></a>
+          </div>
+          
+          <ul>
+            <li><a href="html/about.html">About Us</a></li>
+            <li><a href="html/contactUs.html">Contact Us</a></li>
+            <li><a href="html/privacypolicy.html">Privacy & Policy</a></li>
+        </ul>
+        &copy; 2024 Blood Hive. All rights reserved.
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('slide-menu').classList.toggle('open');
+        }
+        function scrollSlider(direction) {
+            const slider = document.querySelector('.slider');
+        const scrollAmount = 300 * direction; // Scroll left or right
+        slider.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+        }
+    </script>
+
+</body>
+</html>

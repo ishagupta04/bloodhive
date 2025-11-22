@@ -1,0 +1,389 @@
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            box-sizing: border-box;
+            background: linear-gradient(to bottom, #f98f8f, #ffd0cd,#de4438);
+        }
+
+        header {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-color: #b71c1c;
+            color: #fff;
+            padding: 20px 20px;
+            position: relative;
+        }
+
+        .menu {
+            position: absolute;
+            bottom: 10px;
+            left: 10px;
+            cursor: pointer;
+        }
+            
+        .menu:hover {
+            background-color: rgba(0, 0, 0, 0.1);
+            padding: 10px 10px;
+            border-radius: 8px;
+        }
+
+        #slide-menu {
+            position: fixed;
+            left: -250px;
+            top: 0;
+            height: 100%;
+            width: 250px;
+            background-color: #b22222;
+            transition: left 0.3s ease;
+            padding-top: 20px;
+            overflow-y: auto;
+            z-index: 9;
+        }
+
+        #slide-menu.open {
+            left: 0;
+        }
+
+        #slide-menu ul {
+            list-style: none;
+            padding: 20px;
+            color: white;
+        }
+
+        #slide-menu ul li {
+            margin-bottom: 20px;
+        }
+
+        #slide-menu ul li h3 {
+            margin-bottom: 10px;
+            font-size: 1.3em;
+        }
+        .profile-photo {
+            width: 80px;  /* Adjust size as needed */
+            height: 80px;
+            border-radius: 50%; /* Makes it circular */
+            display: block;
+            margin: 10px auto; /* Centers the image */
+            border: 3px solid white; /* Optional: adds a border */
+        }
+        .profile-photo:hover {
+            transform: scale(1.1);
+            transition: transform 0.3s ease-in-out;
+        }
+                
+        hr { 
+            margin: 2em auto;
+            height: 0.5px;
+            background-color:
+            rgb(101, 4, 4);
+            border: none; }
+
+        #slide-menu ul li a {
+            text-decoration: none;
+            color: white;
+            font-size: 18px;
+            padding: 10px;
+            display: block;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        #slide-menu ul li a:hover {
+            background-color: #ffdd00;
+            color: #333;
+        } 
+        .close-btn {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: transparent;
+            border: none;
+            color: white;
+            font-size: 30px;
+            cursor: pointer;
+        }
+
+        .close-btn:hover {
+
+            background-color: #ffdd00;
+            padding: 5px 5px;
+        }
+
+        .menu-icon {
+            width: 40px;
+            height: 40px;
+        }
+
+        .logo {
+            text-align: center;
+            font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+
+        .logo img {
+            width: 50px;
+            height: 50px;
+            vertical-align: middle;
+        }
+
+        .logo span {
+            font-size: 32px;
+            font-weight: bold;
+            margin-left: 0px;
+            vertical-align: middle;
+        }
+
+        .slogan {
+            text-align: center;
+            font-size: 18px;
+            margin-top: 10px;
+        }
+
+        .login {
+            position: absolute;
+            right: 20px;
+            top: 20px;
+        }
+
+        .login button {
+            background-color: rgba(0, 0, 0, 0.1);
+            color: white;
+            border: 2px solid #a90101;
+            padding: 10px 20px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .login button:hover {
+            background-color: #4d60c1;
+            color: #fff;
+            transform: scale(1.05);
+        }
+        .login button a{
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+
+        .video-section {
+        position: relative;
+        width: 100%;
+        height: 50vh;
+        overflow: hidden;
+        z-index: 1;
+        margin-bottom: 25px;
+        }
+
+        .video-section .intro-video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .action-buttons {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .action-buttons button {
+            background-color: #b71c1c;
+            color: #fff;
+            border: none;
+            padding: 25px 30px;
+            font-size: 18px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 0 60px;
+            animation: pulse 1.6s infinite;
+            transition: transform 0.3s;
+        }
+
+        .action-buttons a{
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+
+        .action-buttons button:hover {
+            transform: scale(1.05);
+        }
+
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(183, 28, 28, 0.4);
+            }
+            70% {
+                box-shadow: 0 0 0 20px rgba(183, 28, 28, 0);
+            }
+            100% {
+                box-shadow: 0 0 0 0 rgba(183, 28, 28, 0);
+            }
+        }
+
+        .contents-heading {
+            text-align: center;
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .contents-heading hr {
+            width: 100%;
+            border: 1px solid #b71c1c;
+            margin: 0px ;
+        }
+
+        .slider-container {
+            position: relative;
+        }
+        .prev-button {
+            z-index: 1;
+            position: absolute;
+            left: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: #b71c1c;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            font-size: 16px;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        
+        .prev-button:hover {
+            background-color: #ea1704;
+        }
+        
+
+        .slider {
+            display: flex;
+            overflow-x: auto;
+            scroll-behavior: smooth;
+            gap: 10px;
+            margin: 20px 0;
+            padding: 10px;
+        
+        }
+
+        .slider::-webkit-scrollbar {
+            display: none;
+        }
+
+        .slider-tab {
+            flex-shrink: 0;
+            width: calc(28.33% - 10px); /* Adjust based on your layout */
+            aspect-ratio: 3 / 2;
+            background-size: cover;
+            background-position: center;
+            border: 1px solid #b71c1c;
+            border-radius: 5px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            overflow: hidden;
+            text-decoration: none; /* Remove underline from the link */
+            color: black; /* Ensure the text inside remains visible */
+        }
+        
+        .slider-tab span {
+            background-color: white;
+            padding: 10px;
+            text-align: center;
+            font-size: 16px;
+            font-weight: bold;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        
+        .slider-tab:hover {
+            transform: scale(1.05);
+            cursor: pointer;
+        }
+        
+
+        .slider-tab:nth-child(1) {
+            background-image: url('howtodonate.jpg');
+        }
+
+        .slider-tab:nth-child(2) {
+            background-image: url('bloodavail.jpg');
+        }
+
+        .slider-tab:nth-child(3) {
+            background-image: url('upcomingdrive.jpg');
+        }
+
+        .slider-tab:nth-child(4) {
+            background-image: url('faqsimg.jpg');
+        }
+
+        .slider-tab:nth-child(5) {
+            background-image: url('bloodbankimg.jpg');
+        }
+
+        .next-button {
+            position: absolute;
+            right: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: #b71c1c;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            font-size: 16px;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+
+        .next-button:hover {
+            background-color: #ea1704;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #b71c1c;
+            color: #fff;
+            padding: 10px;
+        }
+        .footer-icons {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        }
+
+        .icon img {
+        width: 30px;
+        height: 30px;
+        transition: transform 0.3s ease;
+        }
+
+        .icon:hover img {
+        transform: scale(1.1);
+        }
+        footer ul {
+        list-style: none;
+        margin-bottom: 10px;
+    }
+
+        footer ul li {
+            display: inline-block;
+            margin: 0 15px;
+        
+        }
+
+        footer ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.1em;
+        }
+        footer ul li a:hover {
+            color: rgb(247, 172, 188);
+            
+        }
